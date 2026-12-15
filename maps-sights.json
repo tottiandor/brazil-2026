@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T01:37:20+00:00",
+ "updatedAt": "2026-12-15T07:24:22+00:00",
  "list": "7s9O81HG05cLmfwJA2ma2C1ordADfg",
  "places": [
   {
@@ -96,7 +96,7 @@
    "name": "Museu Catavento",
    "addr": "Avenida Mercúrio, Parque Dom Pedro II, s/n, São Paulo - SP, 03003-060, Brazília",
    "ll": [
-    -23.54441,
+    -23.54443,
     -46.62735
    ],
    "note": ""
@@ -421,7 +421,7 @@
    "addr": "Praça Mauá, 5 - Saúde, Rio de Janeiro - RJ, 20081-240, Brazília",
    "ll": [
     -22.89666,
-    -43.18196
+    -43.18197
    ],
    "note": ""
   },
